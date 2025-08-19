@@ -1,0 +1,35 @@
+13-08-25
+
+Variable declaration syntax
+
+:root{
+
+--variable-name:value
+
+}
+
+Eg:
+
+body{
+
+background-color: var(--value)
+
+}
+
+14-08-25
+
+fw-bold; bold
+display-1; size increase
+
+.main-head{
+
+background: var(--gradient-1);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;>>>> used to apply gradient
+
+
+}
+
+lh-lg; line height
+
+font-family; font style
